@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my blog</title>
+</head>
+<body style="margin:0; font-family: Arial, sans-serif; background-color:#f1f1f1;">
+
+    <div class="header" style="background-color:#333; padding:20px; text-align:center; color:white;">
+        <h2 style="margin:0;">Fausy's blog</h2>
+    </div>
+
+    <div class="row" style="display:flex; justify-content:center; margin-top:20px;">
+        <div class="leftcol" style="width:70%;">
+            <div class="card" style="background-color:white; padding:20px; margin-bottom:20px; box-shadow:0 2px 5px rgba(0,0,0,0.2);">
+                 <h2 style="margin-top:0;">{{posts.title}}</h2>
+                <h5 style="color:gray;">{{posts.created_at}}</h5>
+                <p style="line-height:1.6;">{{posts.body}}</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
